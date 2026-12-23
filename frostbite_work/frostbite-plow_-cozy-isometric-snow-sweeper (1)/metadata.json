@@ -1,7 +1,0 @@
-{
-  "name": "Frostbite Plow: Cozy Isometric Snow Sweeper",
-  "description": "A cozy 3D isometric snow-plowing game with vehicle upgrades, combo multipliers, dynamic snow drifts, and synth sound effects.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
-
